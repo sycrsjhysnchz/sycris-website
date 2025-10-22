@@ -1,0 +1,46 @@
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-image img {
+    width: 280px;
+    height: 280px;
+  }
+  
+  .hero-stats {
+    justify-content: center;
+  }
+  
+  .navigation ul {
+    gap: 20px;
+  }
+  
+  .nav-link {
+    padding: 6px 12px;
+    font-size: 0.9rem;
+  }
+  
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .hobbies-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .journey-timeline::before {
+    left: 20px;
+  }
+  
+  .timeline-marker {
+    width: 40px;
+  }
+}
